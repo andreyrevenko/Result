@@ -1,0 +1,1052 @@
+2026-03-30 10:22:48,850 INFO Dashboard server starting on port 8080
+2026-03-30 10:24:15,413 INFO Dashboard server starting on port 8080
+2026-03-30 10:24:56,549 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 10:24:56,550 INFO "CONNECT google.com:443 HTTP/1.1" 501 -
+2026-03-30 10:28:03,589 INFO Dashboard server starting on port 8080
+2026-03-30 10:30:52,541 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 10:30:53,186 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 10:30:53,198 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 10:30:53,629 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 10:37:10,951 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 10:38:48,223 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 10:45:34,503 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 10:47:09,484 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 10:47:09,485 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-30 10:49:28,530 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 10:49:28,911 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 10:49:28,918 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 10:52:39,529 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 10:52:39,529 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-30 10:56:14,307 INFO Dashboard server starting on port 8080
+2026-03-30 11:11:22,118 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:11:22,614 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:11:22,630 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:18:39,345 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:18:39,357 INFO "GET /api/data?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:19:26,014 INFO "POST /api/reschedule_reminder?token=result-owner-andrey-2024-secure HTTP/1.0" 401 -
+2026-03-30 11:19:46,980 INFO "POST /api/reschedule_reminder HTTP/1.0" 400 -
+2026-03-30 11:20:08,468 INFO "POST /api/reschedule_reminder HTTP/1.0" 200 -
+2026-03-30 11:26:51,408 INFO "GET /cgi-bin/luci/;stok=/locale HTTP/1.1" 404 -
+2026-03-30 11:27:36,382 INFO "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-30 11:27:36,842 INFO "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-30 11:27:36,857 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,880 INFO "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,899 INFO "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,910 INFO "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,924 INFO "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,944 INFO "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:36,964 INFO "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,012 INFO "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,037 INFO "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,060 INFO "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,084 INFO "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,103 INFO "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,125 INFO "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,150 INFO "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,176 INFO "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,193 INFO "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,213 INFO "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,232 INFO "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,249 INFO "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,273 INFO "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,295 INFO "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,320 INFO "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,348 INFO "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,384 INFO "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,412 INFO "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,427 INFO "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,451 INFO "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,477 INFO "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,491 INFO "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,516 INFO "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,533 INFO "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,556 INFO "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,579 INFO "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,604 INFO "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,621 INFO "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,640 INFO "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,663 INFO "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,689 INFO "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-30 11:27:42,711 INFO "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-30 11:27:42,732 INFO "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 -
+2026-03-30 11:27:42,756 INFO "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 -
+2026-03-30 11:27:42,779 INFO "GET /containers/json HTTP/1.0" 404 -
+2026-03-30 11:28:25,015 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:28:26,349 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:28:26,362 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:28:26,765 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 11:28:49,042 INFO "GET /dashboard?token=OqOEwGTlNXX8L2idHHrkXTs3Nhg9EyEcBPB6KRVonjw HTTP/1.0" 200 -
+2026-03-30 11:28:50,385 INFO _fetch_data: user=Роза, role=manager, scope=company, is_owner=False, period=month
+2026-03-30 11:28:50,393 INFO "GET /api/data?token=OqOEwGTlNXX8L2idHHrkXTs3Nhg9EyEcBPB6KRVonjw&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:28:50,818 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 11:29:34,024 INFO "GET /api/clients?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:29:34,027 INFO "GET /api/partners?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:29:39,738 INFO "GET /api/client_detail?token=OqOEwGTlNXX8L2idHHrkXTs3Nhg9EyEcBPB6KRVonjw&id=11 HTTP/1.0" 200 -
+2026-03-30 11:29:55,358 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=month
+2026-03-30 11:29:55,367 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=me HTTP/1.0" 200 -
+2026-03-30 11:30:02,368 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:30:02,380 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:31:51,179 INFO "GET /dashboard?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I HTTP/1.0" 200 -
+2026-03-30 11:31:52,446 INFO _fetch_data: user=Елена, role=manager, scope=company, is_owner=False, period=month
+2026-03-30 11:31:52,450 INFO "GET /api/data?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:31:53,320 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 11:32:15,596 INFO "GET /api/client_detail?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I&id=24 HTTP/1.0" 200 -
+2026-03-30 11:34:01,344 INFO "GET /dashboard?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I HTTP/1.0" 200 -
+2026-03-30 11:34:03,971 INFO _fetch_data: user=Елена, role=manager, scope=company, is_owner=False, period=month
+2026-03-30 11:34:03,979 INFO "GET /api/data?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:34:03,979 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 11:34:08,656 INFO "GET /api/clients?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I HTTP/1.0" 200 -
+2026-03-30 11:34:08,695 INFO "GET /api/partners?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I HTTP/1.0" 200 -
+2026-03-30 11:34:36,939 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:34:37,371 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:34:37,382 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:34:37,567 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 11:34:41,192 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=month
+2026-03-30 11:34:41,206 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=me HTTP/1.0" 200 -
+2026-03-30 11:34:54,863 INFO "POST /api/add_reminder HTTP/1.0" 200 -
+2026-03-30 11:34:55,066 INFO _fetch_data: user=Елена, role=manager, scope=company, is_owner=False, period=month
+2026-03-30 11:34:55,072 INFO "GET /api/data?token=KNKwFWLJup1ujdmwx0QXv_QP0-BqlCahIU6UjC4El2I&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:42:29,688 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 11:56:45,263 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 11:56:45,908 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 11:56:45,917 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 11:56:46,109 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 12:10:35,260 INFO "GET /version HTTP/1.0" 404 -
+2026-03-30 12:10:35,811 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 12:10:36,352 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 12:10:36,898 INFO "GET /v1 HTTP/1.0" 404 -
+2026-03-30 12:10:37,440 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 12:10:38,630 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 12:10:39,189 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 12:16:14,764 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 12:17:58,253 INFO "GET /securityRealm/user/admin/search/index?q=a HTTP/1.1" 404 -
+2026-03-30 12:24:22,496 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 12:29:45,600 INFO "POST /Autodiscover/Autodiscover.xml HTTP/1.1" 404 -
+2026-03-30 12:31:52,433 INFO "POST /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.1" 404 -
+2026-03-30 12:37:38,084 INFO "GET /dump.sql HTTP/1.0" 404 -
+2026-03-30 12:37:42,160 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:37:42,492 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:37:42,504 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:38:30,176 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.1" 404 -
+2026-03-30 12:38:41,254 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:38:41,578 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:38:41,591 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:38:48,233 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:38:48,546 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:38:48,558 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:44:27,374 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:44:27,750 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:44:27,756 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:45:29,016 INFO "GET /?XDEBUG_SESSION_START=phpstorm HTTP/1.1" 404 -
+2026-03-30 12:50:04,416 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:50:04,797 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:50:04,802 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:50:08,278 INFO "GET /api/clients?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:50:11,679 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=7 HTTP/1.0" 200 -
+2026-03-30 12:51:50,658 INFO "GET /SDK/webLanguage HTTP/1.1" 404 -
+2026-03-30 12:51:54,572 INFO "GET /console/ HTTP/1.1" 404 -
+2026-03-30 12:54:59,319 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:54:59,339 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:54:59,344 INFO "GET /api/data?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 12:54:59,917 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 12:54:59,928 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 12:55:01,383 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 12:56:19,376 INFO "GET /project/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:20,230 INFO "GET /www/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:24,107 INFO "GET /cms/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:26,164 INFO "GET /dev/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:26,996 INFO "GET /core/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:27,942 INFO "GET /admin/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:32,101 INFO "GET /configuration/.env HTTP/1.0" 404 -
+2026-03-30 12:56:35,144 INFO "GET /config/.env HTTP/1.0" 404 -
+2026-03-30 12:56:36,879 INFO "GET /.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:40,299 INFO "GET /backup/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:41,737 INFO "GET /media../.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:42,450 INFO "GET /static../.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:44,507 INFO "GET /api/.env HTTP/1.0" 404 -
+2026-03-30 12:56:45,429 INFO "GET /data/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:47,756 INFO "GET /config.json HTTP/1.0" 404 -
+2026-03-30 12:56:49,822 INFO "GET /public/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:50,770 INFO "GET /docker-compose.prod.yml HTTP/1.0" 404 -
+2026-03-30 12:56:51,474 INFO "GET /build/.env HTTP/1.0" 404 -
+2026-03-30 12:56:52,580 INFO "GET /media/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:57,752 INFO "GET /settings/.env HTTP/1.0" 404 -
+2026-03-30 12:56:58,330 INFO "GET /assets../.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:58,693 INFO "GET /api/.git/config HTTP/1.0" 404 -
+2026-03-30 12:56:59,904 INFO "GET /app/.git/config HTTP/1.0" 404 -
+2026-03-30 12:57:01,031 INFO "GET /files/.git/config HTTP/1.0" 404 -
+2026-03-30 12:57:01,256 INFO "GET /.aws/credentials HTTP/1.0" 404 -
+2026-03-30 12:57:05,546 INFO "GET /server/.git/config HTTP/1.0" 404 -
+2026-03-30 12:57:07,352 INFO "GET /src/.git/config HTTP/1.0" 404 -
+2026-03-30 12:57:09,310 INFO "GET /prod/.env HTTP/1.0" 404 -
+2026-03-30 12:57:11,194 INFO "GET /config/.git/config HTTP/1.0" 404 -
+2026-03-30 12:58:24,956 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 12:58:24,956 INFO "CONNECT ipinfo.io:443 HTTP/1.1" 501 -
+2026-03-30 12:58:25,055 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 12:58:25,055 INFO "CONNECT ipinfo.io:443 HTTP/1.1" 501 -
+----------------------------------------
+Exception occurred during processing of request from ('213.209.159.15', 41113)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 318, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('213.209.159.17', 61001)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 318, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+2026-03-30 12:59:59,279 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-30 13:02:51,636 INFO "GET /_ignition/execute-solution HTTP/1.1" 404 -
+2026-03-30 13:03:31,147 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 13:03:31,147 INFO "CONNECT 185.65.245.140:7227 HTTP/1.1" 501 -
+2026-03-30 13:07:29,168 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 13:11:49,557 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 13:21:39,420 INFO "GET /actuator/gateway/routes HTTP/1.1" 404 -
+2026-03-30 13:22:12,874 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 13:28:52,286 INFO "GET /geoserver HTTP/1.1" 404 -
+2026-03-30 13:30:14,306 INFO "POST / HTTP/1.1" 404 -
+2026-03-30 13:35:24,401 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:35:24,864 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:35:24,877 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:35:51,982 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=24 HTTP/1.0" 200 -
+2026-03-30 13:37:58,464 INFO Dashboard server starting on port 8080
+2026-03-30 13:38:05,906 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:38:06,295 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:38:06,306 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:38:50,919 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:38:51,286 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:38:51,298 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:38:54,011 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:38:54,608 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:38:54,615 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:38:54,779 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 13:43:44,889 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:43:45,219 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:43:45,231 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:44:00,015 INFO Dashboard server starting on port 8080
+2026-03-30 13:44:04,410 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:44:04,772 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 13:44:04,789 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 13:44:33,291 INFO "GET /api/partners?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:44:33,295 INFO "GET /api/clients?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 13:44:42,266 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=24 HTTP/1.0" 200 -
+2026-03-30 13:45:09,261 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=24 HTTP/1.0" 200 -
+2026-03-30 13:46:06,219 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=20 HTTP/1.0" 200 -
+2026-03-30 13:48:00,405 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=16 HTTP/1.0" 200 -
+2026-03-30 13:57:33,134 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 13:58:04,525 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 13:58:28,993 INFO code 400, message Bad HTTP/0.9 request type ('¯ú')
+2026-03-30 13:58:28,993 INFO "¯úÇ1åh¸LrÌìtI" 400 -
+2026-03-30 14:06:51,792 INFO "GET /robots.txt HTTP/1.0" 404 -
+2026-03-30 14:06:58,667 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 14:07:28,102 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 14:08:56,391 INFO "GET / HTTP/1.0" 404 -
+/opt/result-crm/dashboard_server.py:1402: SyntaxWarning: invalid escape sequence '\`'
+  DASHBOARD_HTML = """<!DOCTYPE html>
+2026-03-30 14:11:16,240 INFO Dashboard server starting on port 8080
+2026-03-30 14:11:27,470 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:11:40,020 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:12:35,016 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:13:31,453 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:17:36,596 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:17:36,611 INFO "GET /api/data?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:25:09,365 INFO Dashboard server starting on port 8080
+2026-03-30 14:25:19,968 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:25:20,328 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:25:20,346 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:42:13,765 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 14:42:24,957 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 14:45:38,947 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 14:48:59,439 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:48:59,801 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:48:59,809 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:50:14,064 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:50:14,452 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:50:14,462 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:52:27,886 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:52:28,392 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:52:28,403 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:54:43,316 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:54:43,701 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:54:43,714 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:54:55,678 INFO "GET /.git/config HTTP/1.0" 404 -
+2026-03-30 14:55:02,646 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 14:55:03,234 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 14:55:03,246 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 14:55:03,309 INFO "GET /favicon.ico HTTP/1.0" 404 -
+/opt/result-crm/dashboard_server.py:1402: SyntaxWarning: invalid escape sequence '\`'
+  DASHBOARD_HTML = """<!DOCTYPE html>
+2026-03-30 15:02:22,996 INFO Dashboard server starting on port 8080
+2026-03-30 15:02:29,455 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:02:30,136 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 15:04:36,860 INFO Dashboard server starting on port 8080
+2026-03-30 15:05:35,082 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:05:35,491 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:05:35,508 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:05:41,030 INFO "GET /api/clients?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:08:28,970 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:08:29,647 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:08:29,661 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:09:17,488 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:09:18,103 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:09:18,116 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:09:18,200 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 15:10:56,012 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:10:56,557 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:10:56,568 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:13:21,444 INFO Dashboard server starting on port 8080
+2026-03-30 15:13:26,071 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:13:26,454 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:13:26,472 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:15:31,389 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 15:15:31,389 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-30 15:21:36,306 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 15:29:58,882 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 15:31:17,216 INFO "GET /hudson HTTP/1.0" 404 -
+2026-03-30 15:31:21,196 INFO Dashboard server starting on port 8080
+2026-03-30 15:31:25,718 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:31:26,050 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:31:26,070 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:32:02,457 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=29 HTTP/1.0" 200 -
+2026-03-30 15:32:10,047 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=29 HTTP/1.0" 200 -
+2026-03-30 15:32:26,597 INFO "POST /api/complete_reminder HTTP/1.0" 200 -
+2026-03-30 15:32:26,771 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:32:26,783 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:38:52,962 INFO Dashboard server starting on port 8080
+2026-03-30 15:39:46,981 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:39:47,309 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:39:47,325 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:39:53,528 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=20 HTTP/1.0" 200 -
+2026-03-30 15:41:31,094 INFO "GET /SDK/webLanguage HTTP/1.1" 404 -
+2026-03-30 15:44:00,238 INFO Dashboard server starting on port 8080
+2026-03-30 15:44:05,643 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:44:06,008 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:44:06,025 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:47:06,582 INFO "GET /cgi-bin/luci/;stok=/locale HTTP/1.1" 404 -
+2026-03-30 15:50:48,658 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:50:49,076 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:50:49,089 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 15:50:52,315 INFO "GET http://connectivitycheck.gstatic.com/generate_204 HTTP/1.1" 404 -
+2026-03-30 15:50:52,544 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-30 15:50:52,544 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-30 15:58:34,024 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 15:58:34,367 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 15:58:34,383 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 16:02:23,003 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:02:23,469 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 16:02:23,486 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 16:05:59,834 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:06:00,857 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 16:06:00,866 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 16:10:38,027 INFO Dashboard server starting on port 8080
+2026-03-30 16:10:46,500 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:10:46,996 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:10:47,009 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:14:14,322 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:14:14,323 INFO "HEAD /invoker/EJBInvokerServlet HTTP/1.1" 501 -
+2026-03-30 16:14:21,606 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:14:21,606 INFO "HEAD /jmx-console/HtmlAdaptor?action=inspectMBean&name=jboss.system:type=ServerInfo HTTP/1.1" 501 -
+2026-03-30 16:14:28,881 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:14:28,882 INFO "HEAD /invoker/JMXInvokerServlet HTTP/1.1" 501 -
+2026-03-30 16:14:35,783 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:14:35,783 INFO "HEAD /web-console/ServerInfo.jsp HTTP/1.1" 501 -
+2026-03-30 16:14:57,047 INFO Dashboard server starting on port 8080
+2026-03-30 16:15:01,005 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:15:01,394 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:15:01,408 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:15:56,144 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:15:56,144 INFO "HEAD /invoker/EJBInvokerServlet HTTP/1.0" 501 -
+2026-03-30 16:16:03,285 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:16:03,285 INFO "HEAD /jmx-console/HtmlAdaptor?action=inspectMBean&name=jboss.system:type=ServerInfo HTTP/1.0" 501 -
+2026-03-30 16:16:10,569 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:16:10,569 INFO "HEAD /invoker/JMXInvokerServlet HTTP/1.0" 501 -
+2026-03-30 16:16:18,164 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:16:18,164 INFO "HEAD /web-console/ServerInfo.jsp HTTP/1.0" 501 -
+2026-03-30 16:19:34,112 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:19:34,549 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:19:34,567 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:20:20,443 INFO "GET /dashboard?token=MA1KfTrDku6lqKoRI_StdLjqetefZadRFBfT7L4U4kg HTTP/1.0" 200 -
+2026-03-30 16:20:21,996 INFO _fetch_data: user=М, role=manager, scope=company, is_owner=False, period=all
+2026-03-30 16:20:21,999 INFO "GET /api/data?token=MA1KfTrDku6lqKoRI_StdLjqetefZadRFBfT7L4U4kg&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:20:22,252 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 16:23:46,284 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:23:46,701 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:23:46,719 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:28:38,755 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:28:39,124 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:28:39,136 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:30:56,273 INFO Dashboard server starting on port 8080
+2026-03-30 16:30:59,826 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:31:00,179 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:31:00,202 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:33:42,371 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 16:34:08,752 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 16:34:08,763 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month HTTP/1.0" 200 -
+2026-03-30 16:36:21,632 INFO code 501, message Unsupported method ('HEAD')
+2026-03-30 16:36:21,632 INFO "HEAD / HTTP/1.1" 501 -
+2026-03-30 16:36:21,733 INFO code 400, message Bad request version ("àtI\x01\x87\\IN\x053$\x9eÐA\x8fXÞÀØé@¹Æ\x9cÁ³8ÿ8\x1bYÞ\x00>\x13\x02\x13\x03\x13\x01À,À0\x00\x9fÌ©Ì¨ÌªÀ+À/\x00\x9eÀ$À(\x00kÀ#À'\x00gÀ")
+2026-03-30 16:36:21,734 INFO "  ü÷k¤Å÷JÑ)í>Çß3èAÿðÄå7«ÂôiÊJ àtI\IN3$ÐAXÞÀØé@¹ÆÁ³8ÿ8YÞ >À,À0 Ì©Ì¨ÌªÀ+À/ À$À( kÀ#À' gÀ" 400 -
+2026-03-30 16:36:22,779 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 16:36:22,873 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 16:36:27,070 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 16:36:27,269 INFO "GET /favicon.ico/ads.txt HTTP/1.1" 404 -
+2026-03-30 16:36:27,349 INFO "GET /favicon.ico/app-ads.txt HTTP/1.1" 404 -
+2026-03-30 16:36:27,429 INFO "GET /favicon.ico/sellers.json HTTP/1.1" 404 -
+2026-03-30 16:36:37,292 INFO Dashboard server starting on port 8080
+2026-03-30 16:36:41,859 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:36:42,263 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:36:42,285 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:37:16,525 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:37:17,107 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:37:17,114 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:37:17,214 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 16:38:33,330 INFO Dashboard server starting on port 8080
+2026-03-30 16:38:37,921 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:38:38,342 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:38:38,368 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:38:38,447 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 16:39:40,910 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:39:41,317 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:39:41,338 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:39:53,490 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:39:53,805 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:39:53,812 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:42:11,268 INFO Dashboard server starting on port 8080
+2026-03-30 16:42:15,499 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:42:15,828 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:42:15,850 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:42:18,371 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 16:42:18,387 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 16:42:22,499 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=quarter
+2026-03-30 16:42:22,524 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=quarter&scope=company HTTP/1.0" 200 -
+2026-03-30 16:42:26,239 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=year
+2026-03-30 16:42:26,254 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=year&scope=company HTTP/1.0" 200 -
+2026-03-30 16:42:32,023 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=week
+2026-03-30 16:42:32,041 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=week&scope=company HTTP/1.0" 200 -
+2026-03-30 16:44:02,534 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=year
+2026-03-30 16:44:02,550 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=year&scope=company HTTP/1.0" 200 -
+2026-03-30 16:44:06,263 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=ytd
+2026-03-30 16:44:06,270 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=ytd&scope=company HTTP/1.0" 200 -
+2026-03-30 16:44:13,790 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=week
+2026-03-30 16:44:13,797 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=week&scope=company HTTP/1.0" 200 -
+2026-03-30 16:44:21,394 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=year
+2026-03-30 16:44:21,410 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=year&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:17,883 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 16:48:18,324 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:48:18,341 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:20,945 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=ytd
+2026-03-30 16:48:20,961 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=ytd&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:23,813 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=week
+2026-03-30 16:48:23,821 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=week&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:26,296 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 16:48:26,314 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:29,080 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=quarter
+2026-03-30 16:48:29,097 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=quarter&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:32,708 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=year
+2026-03-30 16:48:32,727 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=year&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:38,074 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 16:48:38,091 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 16:48:52,669 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=69 HTTP/1.0" 200 -
+2026-03-30 16:49:34,635 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=76 HTTP/1.0" 200 -
+2026-03-30 17:04:11,180 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 17:13:38,662 INFO code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x01\x89\x01\x00\x01')
+2026-03-30 17:13:38,662 INFO " iÊ¯A¥_µ±gùålg¸AÍµ¯BWÎ×Ã Ì¨Ì©ÌªÀ,À0 À­ÀÀ$À( kÀ" 400 -
+2026-03-30 17:33:23,284 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 17:37:31,201 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 17:39:19,399 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-30 17:41:17,982 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 17:41:47,578 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 17:50:51,735 INFO "POST /goform/set_LimitClient_cfg HTTP/1.1" 404 -
+2026-03-30 17:59:33,721 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 17:59:34,656 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 17:59:34,679 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 17:59:35,327 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 18:00:35,092 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=73 HTTP/1.0" 200 -
+2026-03-30 18:01:15,256 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=all
+2026-03-30 18:01:15,274 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=me HTTP/1.0" 200 -
+2026-03-30 18:05:40,733 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=ytd
+2026-03-30 18:05:40,738 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=ytd&scope=me HTTP/1.0" 200 -
+2026-03-30 18:05:41,562 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=all
+2026-03-30 18:05:41,569 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=me HTTP/1.0" 200 -
+2026-03-30 18:05:50,412 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 18:05:50,430 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 18:06:00,883 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=77 HTTP/1.0" 200 -
+2026-03-30 18:11:09,251 INFO code 400, message Bad request version ('À#À¬À®À+À')
+2026-03-30 18:11:09,251 INFO "¥ ¡þÊd«Ûà;ß<Lü nÔDHM¯,Úß:×# "Ýôp-$tÃ/²ýÓ¤Æc,í6îÃÒ×?ú   3 gÀÀ¢  9 kÀÀ£  E ¾  Ä ÀÀ	À#À¬À®À+À" 400 -
+2026-03-30 18:11:12,643 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 18:13:15,791 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 18:14:20,419 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 18:14:20,979 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 18:14:20,997 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 18:14:21,192 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 18:14:31,885 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=all
+2026-03-30 18:14:31,898 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=me HTTP/1.0" 200 -
+2026-03-30 18:14:42,806 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 18:14:42,823 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 18:14:59,159 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=81 HTTP/1.0" 200 -
+2026-03-30 18:15:28,562 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=81 HTTP/1.0" 200 -
+2026-03-30 18:15:35,336 INFO "GET /api/clients?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 18:15:35,478 INFO "GET /api/partners?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-30 18:16:08,599 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=week
+2026-03-30 18:16:08,615 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=week&scope=company HTTP/1.0" 200 -
+2026-03-30 18:16:10,638 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-30 18:16:10,654 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-30 18:16:12,991 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=quarter
+2026-03-30 18:16:13,007 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=quarter&scope=company HTTP/1.0" 200 -
+2026-03-30 18:16:15,412 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=year
+2026-03-30 18:16:15,431 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=year&scope=company HTTP/1.0" 200 -
+2026-03-30 18:16:18,881 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=ytd
+2026-03-30 18:16:18,897 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=ytd&scope=company HTTP/1.0" 200 -
+2026-03-30 18:16:21,655 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-30 18:16:21,671 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 18:40:40,094 INFO "GET http://ip-api.com/json/ HTTP/1.1" 404 -
+2026-03-30 18:48:26,709 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 18:49:34,961 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 18:49:54,907 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 18:49:55,412 INFO "GET /manage/account/login HTTP/1.0" 404 -
+2026-03-30 18:49:56,303 INFO "GET /admin/index.html HTTP/1.0" 404 -
+2026-03-30 18:49:57,988 INFO "GET /index.html HTTP/1.0" 404 -
+2026-03-30 18:49:59,476 INFO "GET /+CSCOE+/logon.html HTTP/1.0" 404 -
+2026-03-30 18:49:59,962 INFO "GET /cgi-bin/login.cgi HTTP/1.0" 404 -
+2026-03-30 18:50:00,504 INFO "GET /login.htm HTTP/1.0" 404 -
+2026-03-30 18:50:01,256 INFO "GET /login.html HTTP/1.0" 404 -
+2026-03-30 18:50:01,728 INFO "GET /login.jsp HTTP/1.0" 404 -
+2026-03-30 18:50:02,176 INFO "GET /login HTTP/1.0" 404 -
+2026-03-30 18:50:02,664 INFO "GET /doc/index.html HTTP/1.0" 404 -
+2026-03-30 18:50:03,178 INFO "GET /remote/login HTTP/1.0" 404 -
+2026-03-30 18:50:04,506 INFO "GET /admin/login.asp HTTP/1.0" 404 -
+2026-03-30 18:50:04,758 INFO "GET /web/ HTTP/1.0" 404 -
+2026-03-30 18:50:05,192 INFO "GET /webpages/login.html HTTP/1.0" 404 -
+2026-03-30 18:50:05,964 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 18:59:46,268 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 19:00:57,270 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 19:01:15,452 INFO code 400, message Bad request version ('À\x14À')
+2026-03-30 19:01:15,452 INFO " ý  ù`}ºaÆME RL[fTñû8ÜÃ"l$ÐÈx@i~þÝ ½qu.^ý)2:ùÏí¦XÙ®àùißÐ &Ì¨Ì©À/À0À+À,ÀÀ	ÀÀ" 400 -
+2026-03-30 19:01:21,032 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 19:01:22,038 INFO "GET /manage/account/login HTTP/1.1" 404 -
+2026-03-30 19:01:22,961 INFO "GET /admin/index.html HTTP/1.1" 404 -
+2026-03-30 19:01:23,608 INFO "GET /index.html HTTP/1.1" 404 -
+2026-03-30 19:01:24,500 INFO "GET /+CSCOE+/logon.html HTTP/1.1" 404 -
+2026-03-30 19:01:25,106 INFO "GET /cgi-bin/login.cgi HTTP/1.1" 404 -
+2026-03-30 19:01:26,113 INFO "GET /login.htm HTTP/1.1" 404 -
+2026-03-30 19:01:26,984 INFO "GET /login.html HTTP/1.1" 404 -
+2026-03-30 19:01:28,225 INFO "GET /login.jsp HTTP/1.1" 404 -
+2026-03-30 19:01:28,769 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 19:01:29,616 INFO "GET /doc/index.html HTTP/1.1" 404 -
+2026-03-30 19:01:31,043 INFO "GET /remote/login HTTP/1.1" 404 -
+2026-03-30 19:01:32,058 INFO "GET /admin/login.asp HTTP/1.1" 404 -
+2026-03-30 19:01:32,529 INFO "GET /web/ HTTP/1.1" 404 -
+2026-03-30 19:01:33,095 INFO "GET /webpages/login.html HTTP/1.1" 404 -
+2026-03-30 19:01:33,538 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 19:33:30,015 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 19:36:56,656 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 19:36:56,763 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 19:36:56,864 INFO "GET /HNAP1 HTTP/1.1" 404 -
+2026-03-30 19:36:56,938 INFO "POST /onvif/device_service HTTP/1.1" 404 -
+2026-03-30 19:36:57,013 INFO "GET /PSIA/index HTTP/1.1" 404 -
+2026-03-30 19:36:58,593 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 19:41:30,014 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 19:48:14,372 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 19:54:44,071 INFO "GET /cgi-bin/luci/;stok=/locale HTTP/1.1" 404 -
+2026-03-30 20:04:53,020 INFO "POST /Autodiscover/Autodiscover.xml HTTP/1.0" 404 -
+2026-03-30 20:12:00,600 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-30 20:14:10,725 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 20:15:06,671 INFO "POST /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 20:16:36,755 INFO "GET http://ip-api.com/json/ HTTP/1.1" 404 -
+2026-03-30 20:25:07,035 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 20:26:26,137 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 20:32:40,474 INFO "GET /admin/config.php HTTP/1.0" 404 -
+2026-03-30 20:35:38,667 INFO "GET /solr/admin/info/system?wt=json HTTP/1.0" 404 -
+2026-03-30 20:41:49,966 INFO code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x00ü\x01\x00\x00ø\x03\x03ôÜÜþæ')
+2026-03-30 20:41:49,966 INFO " ü  øôÜÜþæ ¥6ÍP" 400 -
+2026-03-30 20:42:00,884 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 20:42:02,114 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-30 20:42:03,294 INFO "GET /robots.txt HTTP/1.1" 404 -
+2026-03-30 20:42:04,519 INFO "GET /sitemap.xml HTTP/1.1" 404 -
+2026-03-30 20:46:38,844 INFO "GET /.cursorrules HTTP/1.0" 404 -
+2026-03-30 20:52:33,739 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 20:54:31,460 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-30 20:57:41,339 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 20:57:44,531 INFO "GET /.well-known/security.txt HTTP/1.0" 404 -
+2026-03-30 21:11:56,299 INFO "GET /?XDEBUG_SESSION_START=phpstorm HTTP/1.0" 404 -
+2026-03-30 21:26:33,476 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 21:32:48,739 INFO "GET /console/ HTTP/1.0" 404 -
+----------------------------------------
+Exception occurred during processing of request from ('69.164.217.74', 38522)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 318, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+2026-03-30 21:33:16,145 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 21:39:59,701 INFO "GET /_ignition/execute-solution HTTP/1.0" 404 -
+2026-03-30 21:41:56,468 INFO "GET /login HTTP/1.1" 404 -
+2026-03-30 21:50:23,719 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 21:59:59,242 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 22:11:10,465 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 22:13:11,980 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 22:13:56,746 INFO "GET /actuator/gateway/routes HTTP/1.0" 404 -
+2026-03-30 22:14:57,750 INFO "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-30 22:14:59,934 INFO "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-30 22:15:02,653 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:05,459 INFO "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:07,998 INFO "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:10,765 INFO "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:13,907 INFO "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:16,440 INFO "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:19,596 INFO "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:22,786 INFO "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:25,335 INFO "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:28,423 INFO "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:31,267 INFO "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:33,850 INFO "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:37,194 INFO "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:40,517 INFO "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:43,568 INFO "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:46,565 INFO "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:49,179 INFO "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:52,498 INFO "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:55,751 INFO "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:15:58,028 INFO "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:01,347 INFO "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:04,452 INFO "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:07,269 INFO "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:10,617 INFO "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:13,258 INFO "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:16,267 INFO "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:19,476 INFO "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:22,307 INFO "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:24,924 INFO "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:28,397 INFO "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:31,198 INFO "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:34,180 INFO "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:37,391 INFO "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:40,198 INFO "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:43,544 INFO "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:46,213 INFO "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:49,102 INFO "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-30 22:16:52,166 INFO "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-30 22:16:54,998 INFO "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-30 22:16:57,777 INFO "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 -
+2026-03-30 22:17:01,315 INFO "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 -
+2026-03-30 22:17:04,073 INFO "GET /containers/json HTTP/1.0" 404 -
+2026-03-30 22:20:55,631 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 22:39:31,423 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 22:46:30,461 INFO "GET / HTTP/1.1" 404 -
+2026-03-30 22:47:09,805 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 22:53:42,501 INFO "GET /dashboard?token=MA1KfTrDku6lqKoRI_StdLjqetefZadRFBfT7L4U4kg HTTP/1.0" 200 -
+2026-03-30 22:53:42,878 INFO _fetch_data: user=М, role=manager, scope=company, is_owner=False, period=all
+2026-03-30 22:53:42,885 INFO "GET /api/data?token=MA1KfTrDku6lqKoRI_StdLjqetefZadRFBfT7L4U4kg&period=all&scope=company HTTP/1.0" 200 -
+2026-03-30 22:53:43,938 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-30 22:56:57,121 INFO "GET /geoserver HTTP/1.0" 404 -
+2026-03-30 23:03:18,085 INFO "GET / HTTP/1.0" 404 -
+2026-03-30 23:06:31,943 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 00:01:46,215 INFO "POST / HTTP/1.0" 404 -
+2026-03-31 00:14:08,556 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 00:16:58,557 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 00:18:23,817 INFO "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-31 00:20:33,444 INFO "GET http://api.ipify.org/?format=json HTTP/1.1" 404 -
+2026-03-31 00:20:55,759 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 00:20:55,759 INFO "CONNECT www.shadowserver.org:443 HTTP/1.1" 501 -
+2026-03-31 00:21:15,827 INFO "GET /geoserver/web/ HTTP/1.1" 404 -
+2026-03-31 00:44:26,918 INFO code 400, message Bad request version ('À\x13À')
+2026-03-31 00:44:26,918 INFO " î  ê«Èe2.C¢ GIrä¢¨v"Pv^OÎónç ³+­ËÚüNsÚ2±Á¶£J©ÄEf>íöd &À+À/À,À0Ì©Ì¨À	ÀÀ" 400 -
+2026-03-31 00:44:27,159 INFO code 400, message Bad request version ('À(À$À\x14À')
+2026-03-31 00:44:27,159 INFO " Ê  Æ (Ë§Ò0+TêÆ^¼ª¢û;O'J(»ìÏL·3:äO  hÌÌÀ/À+À0À,ÀÀÀ'À#ÀÀ	À(À$ÀÀ" 400 -
+2026-03-31 01:00:04,075 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 01:09:47,144 INFO "GET /SDK/webLanguage HTTP/1.1" 404 -
+2026-03-31 01:13:43,214 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 01:17:29,131 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 01:23:24,954 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 01:23:24,954 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-31 01:24:11,614 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 01:52:33,649 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 02:03:47,550 INFO "POST / HTTP/1.1" 404 -
+2026-03-31 02:03:48,237 INFO "POST /_next HTTP/1.1" 404 -
+2026-03-31 02:03:48,687 INFO "POST /api HTTP/1.1" 404 -
+2026-03-31 02:03:48,990 INFO "POST /_next/server HTTP/1.1" 404 -
+2026-03-31 02:03:50,189 INFO "POST /app HTTP/1.1" 404 -
+2026-03-31 02:03:50,293 INFO "POST /api/route HTTP/1.1" 404 -
+2026-03-31 02:11:03,738 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 02:11:03,798 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-31 02:11:46,787 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-31 02:13:48,637 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 02:21:17,269 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 02:22:06,835 INFO "GET /webui/ HTTP/1.0" 404 -
+2026-03-31 02:23:34,617 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-31 02:24:47,146 INFO "GET /geoserver/web/ HTTP/1.0" 404 -
+2026-03-31 03:09:35,189 INFO "GET /login HTTP/1.1" 404 -
+2026-03-31 03:19:27,353 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 03:19:27,645 INFO code 400, message Bad request syntax ('MGLNDD_37.27.253.69_8080')
+2026-03-31 03:19:27,645 INFO "MGLNDD_37.27.253.69_8080" 400 -
+2026-03-31 03:37:34,023 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 03:48:55,523 INFO "GET /SDK/webLanguage HTTP/1.1" 404 -
+2026-03-31 03:57:13,640 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 03:57:17,459 INFO "GET /.well-known/security.txt HTTP/1.0" 404 -
+2026-03-31 04:19:45,087 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 04:25:59,252 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 04:34:44,266 INFO "GET /boaform/admin/formLogin?username=ec8&psd=ec8 HTTP/1.0" 404 -
+2026-03-31 04:40:38,217 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 04:50:48,849 INFO "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 04:50:49,060 INFO "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 04:50:50,432 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:50:50,646 INFO "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:50:52,930 INFO "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:50:54,850 INFO "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:03,553 INFO "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:05,728 INFO "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:05,938 INFO "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:06,150 INFO "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:06,359 INFO "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:07,329 INFO "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:07,542 INFO "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:07,751 INFO "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:09,376 INFO "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:09,587 INFO "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:09,805 INFO "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:10,021 INFO "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:10,231 INFO "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:10,441 INFO "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:10,652 INFO "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:11,313 INFO "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:11,525 INFO "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:11,735 INFO "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:11,944 INFO "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:12,985 INFO "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:13,626 INFO "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:13,835 INFO "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:14,050 INFO "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:14,682 INFO "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:14,895 INFO "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:15,520 INFO "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:16,699 INFO "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:18,082 INFO "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:18,704 INFO "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:19,330 INFO "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:19,539 INFO "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:19,751 INFO "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:20,794 INFO "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 04:51:21,003 INFO "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 04:51:21,213 INFO "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 04:51:21,425 INFO "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 -
+2026-03-31 04:51:21,636 INFO "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 -
+2026-03-31 04:51:21,849 INFO "GET /containers/json HTTP/1.0" 404 -
+2026-03-31 05:08:38,058 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:11:18,495 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:11:44,932 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:11:45,032 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-31 05:20:26,274 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:32:17,256 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:34:04,727 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 05:40:06,392 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 06:12:10,380 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 06:47:26,377 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 06:50:12,790 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 06:51:52,822 INFO Dashboard server starting on port 8080
+----------------------------------------
+Exception occurred during processing of request from ('66.132.195.32', 17880)
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 318, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+2026-03-31 06:52:20,675 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 06:52:29,006 INFO code 400, message Bad request version ('À\x14À')
+2026-03-31 06:52:29,006 INFO " î  ê¦ÚF,O]Ùù6s1WyµxîO§U×	 G_ní Ã@E&¢ØØ©UuUOá þÂÂ@_a6K6 &Ì¨Ì©À/À0À+À,ÀÀ	ÀÀ" 400 -
+2026-03-31 06:52:30,339 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 06:52:32,053 INFO code 505, message Invalid HTTP version (2.0)
+2026-03-31 06:52:32,053 INFO "PRI * HTTP/2.0" 505 -
+2026-03-31 06:52:41,034 INFO code 400, message Bad request version ('À\x14À')
+2026-03-31 06:52:41,035 INFO " î  ê8V§é,éð¸O§^U+u\!øÃ×¡Ù¤u ù&Ó6)Ï¡E`ñtx]ÖªqzìÌ2ÑöÚ &Ì¨Ì©À/À0À+À,ÀÀ	ÀÀ" 400 -
+2026-03-31 06:52:43,383 INFO "GET /login HTTP/1.1" 404 -
+2026-03-31 06:55:09,729 INFO Dashboard server starting on port 8080
+2026-03-31 06:58:25,369 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 06:58:26,142 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 06:58:26,164 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 07:01:30,040 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 07:01:30,040 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-31 07:03:46,364 INFO code 400, message Bad request version ('À\x13À')
+2026-03-31 07:03:46,364 INFO " î  ê¢Hk#ö¬wÅr2ºL¶¤²,yK°czì­\¶6Ð QÅÝÃDrüÏöHG0SeBÈnÉ¨ÍééØ'e &À+À/À,À0Ì©Ì¨À	ÀÀ" 400 -
+2026-03-31 07:03:46,437 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 07:03:46,515 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 07:05:03,290 INFO "GET /.env.production.local HTTP/1.1" 404 -
+2026-03-31 07:05:03,819 INFO "GET /cms/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:06,325 INFO "GET /backup/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:07,282 INFO "GET /static../.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:08,261 INFO "GET /www/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:09,095 INFO "GET /docker-compose.prod.yml HTTP/1.1" 404 -
+2026-03-31 07:05:10,132 INFO "GET /.env.backup HTTP/1.1" 404 -
+2026-03-31 07:05:11,780 INFO "GET /config.json HTTP/1.1" 404 -
+2026-03-31 07:05:11,952 INFO "GET /.env.test HTTP/1.1" 404 -
+2026-03-31 07:05:13,048 INFO "GET /data/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:14,904 INFO "GET /media/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:16,555 INFO "GET /config/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:17,813 INFO "GET /.env.preprod HTTP/1.1" 404 -
+2026-03-31 07:05:18,732 INFO "GET /.env.secret HTTP/1.1" 404 -
+2026-03-31 07:05:19,447 INFO "GET /config/.env HTTP/1.1" 404 -
+2026-03-31 07:05:21,529 INFO "GET /settings/.env HTTP/1.1" 404 -
+2026-03-31 07:05:21,901 INFO "GET /public/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:22,745 INFO "GET /.env.testing.local HTTP/1.1" 404 -
+2026-03-31 07:05:23,961 INFO "GET /.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:24,275 INFO "GET /dev/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:25,242 INFO "GET /.env.qa HTTP/1.1" 404 -
+2026-03-31 07:05:25,932 INFO "GET /.env.staging.local HTTP/1.1" 404 -
+2026-03-31 07:05:26,474 INFO "GET /.env.template HTTP/1.1" 404 -
+2026-03-31 07:05:27,535 INFO "GET /api/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:28,489 INFO "GET /.env.prod HTTP/1.1" 404 -
+2026-03-31 07:05:30,581 INFO "GET /core/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:31,561 INFO "GET /.env.dev HTTP/1.1" 404 -
+2026-03-31 07:05:33,466 INFO "GET /.env.local HTTP/1.1" 404 -
+2026-03-31 07:05:34,469 INFO "GET /.env.default HTTP/1.1" 404 -
+2026-03-31 07:05:35,036 INFO "GET /api/.env HTTP/1.1" 404 -
+2026-03-31 07:05:35,117 INFO "GET /prod/.env HTTP/1.1" 404 -
+2026-03-31 07:05:35,364 INFO "GET /project/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:35,541 INFO "GET /.env.dist HTTP/1.1" 404 -
+2026-03-31 07:05:35,977 INFO "GET /.env.live HTTP/1.1" 404 -
+2026-03-31 07:05:37,062 INFO "GET /.env_sample HTTP/1.1" 404 -
+2026-03-31 07:05:37,503 INFO "GET /.env.stage HTTP/1.1" 404 -
+2026-03-31 07:05:37,613 INFO "GET /media../.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:38,216 INFO "GET /admin/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:39,095 INFO "GET /.env.bak HTTP/1.1" 404 -
+2026-03-31 07:05:39,703 INFO "GET /.env.prod.local HTTP/1.1" 404 -
+2026-03-31 07:05:40,867 INFO "GET /.env.testing HTTP/1.1" 404 -
+2026-03-31 07:05:40,981 INFO "GET /.env.uat HTTP/1.1" 404 -
+2026-03-31 07:05:41,362 INFO "GET /app/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:42,096 INFO "GET /.env.production HTTP/1.1" 404 -
+2026-03-31 07:05:43,213 INFO "GET /assets../.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:43,780 INFO "GET /files/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:44,066 INFO "GET /src/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:44,281 INFO "GET /.aws/credentials HTTP/1.1" 404 -
+2026-03-31 07:05:44,620 INFO "GET /.env.sandbox HTTP/1.1" 404 -
+2026-03-31 07:05:44,852 INFO "GET /build/.env HTTP/1.1" 404 -
+2026-03-31 07:05:45,812 INFO "GET /configuration/.env HTTP/1.1" 404 -
+2026-03-31 07:05:46,764 INFO "GET /.env HTTP/1.1" 404 -
+2026-03-31 07:05:47,922 INFO "GET /.env.ci HTTP/1.1" 404 -
+2026-03-31 07:05:49,451 INFO "GET /.env.dev.local HTTP/1.1" 404 -
+2026-03-31 07:05:50,766 INFO "GET /.env.development.local HTTP/1.1" 404 -
+2026-03-31 07:05:51,288 INFO "GET /.envrc HTTP/1.1" 404 -
+2026-03-31 07:05:51,861 INFO "GET /server/.git/config HTTP/1.1" 404 -
+2026-03-31 07:05:52,017 INFO "GET /.env.config HTTP/1.1" 404 -
+2026-03-31 07:05:53,780 INFO "GET /.env.save HTTP/1.1" 404 -
+2026-03-31 07:14:30,078 INFO Dashboard server starting on port 8080
+2026-03-31 07:35:27,919 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 07:35:29,495 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 07:35:29,520 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 07:35:29,725 INFO "GET /favicon.ico HTTP/1.0" 404 -
+2026-03-31 07:35:44,485 INFO _fetch_data: user=Андрей, role=owner, scope=me, is_owner=False, period=all
+2026-03-31 07:35:44,494 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=me HTTP/1.0" 200 -
+2026-03-31 07:37:41,644 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 07:37:42,051 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 07:37:42,063 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 07:46:01,085 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 07:48:06,547 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 07:49:51,566 INFO code 400, message Bad request version ('À\x14À')
+2026-03-31 07:49:51,566 INFO " {  wq4X ~ú×@kLa5ùÇ­\ëÿt¡¨æâ  À/À+ÀÀÀÀ	ÀÀ" 400 -
+2026-03-31 07:51:08,370 INFO code 400, message Bad request syntax ('SSH-2.0-Go')
+2026-03-31 07:51:08,371 INFO "SSH-2.0-Go" 400 -
+2026-03-31 07:52:08,432 INFO code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x00{\x01\x00\x00w\x03\x03#\x84Sþ\x1bÃÖbÄ!ùcãy¡ÈY]@gt?Un\x17ì\x18,ñd-=\x00\x00\x1aÀ/À+À\x11À\x07À\x13À')
+2026-03-31 07:52:08,432 INFO " {  w#SþÃÖbÄ!ùcãy¡ÈY]@gt?Unì,ñd-=  À/À+ÀÀÀÀ	ÀÀ" 400 -
+2026-03-31 07:56:05,730 INFO "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 07:56:05,941 INFO "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 07:56:06,152 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:06,363 INFO "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:06,574 INFO "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:06,791 INFO "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:07,009 INFO "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:07,220 INFO "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:07,431 INFO "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:07,642 INFO "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:07,853 INFO "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:08,076 INFO "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:08,727 INFO "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:08,944 INFO "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:09,155 INFO "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:09,366 INFO "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:09,584 INFO "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:10,223 INFO "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:10,434 INFO "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:11,071 INFO "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:11,282 INFO "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:11,494 INFO "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:12,127 INFO "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:12,338 INFO "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:12,555 INFO "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:13,187 INFO "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:13,398 INFO "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:13,624 INFO "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:13,849 INFO "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:14,060 INFO "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:14,271 INFO "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:14,483 INFO "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:14,698 INFO "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:15,327 INFO "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:15,538 INFO "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:15,753 INFO "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:15,964 INFO "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:16,175 INFO "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:16,386 INFO "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 07:56:16,601 INFO "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 07:56:17,239 INFO "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 07:56:17,451 INFO "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 -
+2026-03-31 07:56:17,673 INFO "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 -
+2026-03-31 07:56:18,312 INFO "GET /containers/json HTTP/1.0" 404 -
+2026-03-31 07:58:19,228 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 07:58:19,623 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 07:58:19,641 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 08:07:17,814 INFO "GET /SDK/webLanguage HTTP/1.1" 404 -
+2026-03-31 08:07:37,794 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-31 08:18:36,594 INFO "GET /login HTTP/1.1" 404 -
+2026-03-31 08:21:08,121 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 08:21:08,121 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-31 08:24:36,818 INFO "GET /login HTTP/1.1" 404 -
+2026-03-31 08:26:15,327 INFO "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 08:26:16,896 INFO "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 -
+2026-03-31 08:26:17,115 INFO "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:17,332 INFO "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:18,112 INFO "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:18,330 INFO "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:19,024 INFO "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:19,242 INFO "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:19,912 INFO "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:20,128 INFO "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:20,784 INFO "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:21,001 INFO "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:21,218 INFO "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:22,296 INFO "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:22,512 INFO "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:22,730 INFO "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:23,792 INFO "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:24,012 INFO "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:24,232 INFO "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:24,873 INFO "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:25,097 INFO "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:25,315 INFO "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:25,532 INFO "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:26,592 INFO "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:26,810 INFO "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:27,029 INFO "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:27,250 INFO "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:27,888 INFO "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:28,105 INFO "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:26:28,324 INFO "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:23,521 INFO "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:24,168 INFO "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:24,385 INFO "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:24,607 INFO "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:24,830 INFO "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:25,897 INFO "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:26,118 INFO "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:26,334 INFO "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:26,968 INFO "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 -
+2026-03-31 08:27:27,602 INFO "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 08:27:27,821 INFO "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 -
+2026-03-31 08:27:28,880 INFO "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 -
+2026-03-31 08:27:29,096 INFO "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 -
+2026-03-31 08:27:29,314 INFO "GET /containers/json HTTP/1.0" 404 -
+2026-03-31 08:42:46,237 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 08:42:46,237 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-31 08:45:14,741 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 08:45:15,130 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 08:45:15,145 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 08:45:32,979 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-31 08:45:32,984 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-31 08:48:13,387 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 08:49:31,854 INFO "GET / HTTP/1.0" 404 -
+2026-03-31 08:58:16,409 INFO "GET /SDK/webLanguage HTTP/1.0" 404 -
+2026-03-31 08:58:22,851 INFO Dashboard server starting on port 8080
+2026-03-31 08:58:29,732 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 08:58:30,127 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 08:58:30,147 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 08:58:32,662 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=month
+2026-03-31 08:58:32,668 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=month&scope=company HTTP/1.0" 200 -
+2026-03-31 08:58:46,963 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=84 HTTP/1.0" 200 -
+2026-03-31 09:01:34,316 INFO "GET / HTTP/1.1" 404 -
+2026-03-31 09:02:46,277 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:02:46,677 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:02:46,692 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:05:52,734 INFO Dashboard server starting on port 8080
+2026-03-31 09:05:56,212 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:05:56,550 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:05:56,569 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:06:00,909 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:06:01,248 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:06:01,264 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:07:20,464 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:07:20,796 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:07:20,805 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:09:43,755 INFO Dashboard server starting on port 8080
+2026-03-31 09:09:47,270 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:09:47,614 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:09:47,633 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:12:00,610 INFO Dashboard server starting on port 8080
+2026-03-31 09:12:04,162 INFO "GET /dashboard?token=result-owner-andrey-2024-secure HTTP/1.0" 200 -
+2026-03-31 09:12:04,505 INFO _fetch_data: user=Андрей, role=owner, scope=company, is_owner=True, period=all
+2026-03-31 09:12:04,524 INFO "GET /api/data?token=result-owner-andrey-2024-secure&period=all&scope=company HTTP/1.0" 200 -
+2026-03-31 09:12:23,482 INFO "GET /api/client_detail?token=result-owner-andrey-2024-secure&id=65 HTTP/1.0" 200 -
+2026-03-31 09:23:17,305 INFO "GET /hudson HTTP/1.1" 404 -
+2026-03-31 09:24:13,856 INFO code 501, message Unsupported method ('CONNECT')
+2026-03-31 09:24:13,856 INFO "CONNECT www.google.com:443 HTTP/1.1" 501 -
+2026-03-31 09:48:02,991 INFO "GET /developmentserver/metadatauploader HTTP/1.0" 404 -
+2026-03-31 10:24:13,798 INFO code 400, message Bad request version ('À\x14À')
+2026-03-31 10:24:13,799 INFO " {  wåmðzl?qr´þÆRäO¯T;Ò«ÌØk¡  À/À+ÀÀÀÀ	ÀÀ" 400 -
+2026-03-31 10:27:42,335 INFO "GET /login HTTP/1.1" 404 -
+2026-03-31 10:27:43,486 INFO "GET / HTTP/1.0" 404 -
